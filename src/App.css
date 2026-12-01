@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eeeeee;
+  color: #222;
+}
+
+.pagina {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.cartao {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 28px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px #00000015;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 26px;
+}
+
+.cartao > p {
+  color: #555;
+  margin-bottom: 22px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin: 12px 0 6px;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px;
+  background: #3569c8;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2855a6;
+}
+
+.mensagem {
+  margin-top: 16px;
+  color: #b3261e !important;
+  font-size: 14px;
+}
+
+.rodape {
+  margin-top: 18px !important;
+  font-size: 14px;
+  text-align: center;
+}
+
+a {
+  color: #3569c8;
+}
+
+.dados {
+  margin: 22px 0;
+  line-height: 1.7;
+}
